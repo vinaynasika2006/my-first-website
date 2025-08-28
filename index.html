@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Website Design - Vinay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <section class="header">
+    <nav>
+      <a href="index.html"><img src="images/logo.jpg" alt="Logo"></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">EXERCISES</a></li>
+          <li><a href="#">PROFILE</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <div class="text-box">
+      <h1>My First Web Page</h1>
+      <p>I’m Vinay Nasika, a curious learner driven by passion and growth.
+        I believe in turning ideas into reality through dedication.</p>
+      <a href="#" class="hero-btn">Visit this to know about me</a>
+    </div>
+  </section>
+
+  <!-- Exercises Section -->
+  <section class="exercises">
+    <h1>Exercises I Need</h1>
+    <p>Exercises make learning easier by helping us remember better and think more clearly.</p>
+    <div class="row">
+      <div class="exercises-col">
+        <h3>Beginner</h3>
+        <p>HTML exercises help learners understand how to structure web content using tags. They improve hands-on skills and make it easier to build real web pages confidently.</p>
+      </div>
+      <div class="exercises-col">
+        <h3>Intermediate</h3>
+        <p>HTML exercises help learners understand how to structure web content using tags. They improve hands-on skills and make it easier to build real web pages confidently.</p>
+      </div>
+      <div class="exercises-col">
+        <h3>Pro</h3>
+        <p>HTML exercises help learners understand how to structure web content using tags. They improve hands-on skills and make it easier to build real web pages confidently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Section -->
+  <section class="campus">
+    <h1>Campus</h1>
+    <p>A campus is a vibrant space where students learn, connect, and grow together.</p>
+    <div class="row">
+      <div class="campus-col">
+        <img src="images/london.png" alt="London Campus">
+        <div class="layer"><h3>London</h3></div>
+      </div>
+      <div class="campus-col">
+        <img src="images/newyork.png" alt="New York Campus">
+        <div class="layer"><h3>New York</h3></div>
+      </div>
+      <div class="campus-col">
+        <img src="images/washington.png" alt="Washington Campus">
+        <div class="layer"><h3>Washington</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section class="facilities">
+    <h1>Our College Facilities</h1>
+    <p>The campus offers excellent facilities to support students’ academic and personal needs.</p>
+    <div class="row">
+      <div class="facilities-col">
+        <img src="images/library.png" alt="Library">
+        <h3>World Class Library</h3>
+        <p>The library provides a vast collection of resources for study, research, collaboration, and knowledge sharing.</p>
+      </div>
+      <div class="facilities-col">
+        <img src="images/basketball.png" alt="Playground">
+        <h3>Playground</h3>
+        <p>The playground offers ample space for sports, recreation, fitness, and teamwork.</p>
+      </div>
+      <div class="facilities-col">
+        <img src="images/cafeteria.png" alt="Canteen">
+        <h3>Canteen</h3>
+        <p>The canteen serves delicious, hygienic food and snacks, fostering social interaction and student bonding.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h1>What Our Students Say</h1>
+    <p>Students appreciate our supportive learning environment and great facilities.</p>
+    <div class="row">
+      <div class="testimonial-col">
+        <img src="images/user1.jpg" alt="Md. Shahid Khan">
+        <div>
+          <p>My college provides a wonderful learning environment with dedicated professors and great facilities.</p>
+          <h3>Md. Shahid Khan</h3>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-o"></i>
+        </div>
+      </div>
+      <div class="testimonial-col">
+        <img src="images/user2.jpg" alt="N. Vinay Sai Kalyan">
+        <div>
+          <p>My college provides a wonderful learning environment with dedicated professors and great facilities.</p>
+          <h3>N. Vinay Sai Kalyan</h3>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-half-o"></i>
+        </div>
+      </div>
+      <div class="testimonial-col">
+        <img src="images/user3.jpg" alt="K. Delhi Babu">
+        <div>
+          <p>My college provides a wonderful learning environment with dedicated professors and great facilities.</p>
+          <h3>K. Delhi Babu</h3>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star"></i>
+          <i class="fa fa-star-o"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h1>Enroll for our various online courses <br>From anywhere in the world</h1>
+    <a href="#" class="hero-btn">Contact us</a>
+  </section>
+
+  <!-- Footer -->
+  <section class="footer">
+    <h4>About us</h4>
+    <p>We are dedicated to delivering innovative solutions that make a difference. Our team believes in quality, integrity, and customer satisfaction.</p>
+    <div class="icons">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-linkedin"></i>
+    </div>
+    <p>Made with ❤️ by Vinay Nasika</p>
+  </section>
+
+  <script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu() {
+      navLinks.style.right = "0";
+    }
+    function hideMenu() {
+      navLinks.style.right = "-200px";
+    }
+  </script>
+</body>
+</html>
